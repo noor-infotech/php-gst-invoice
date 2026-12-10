@@ -1,0 +1,36 @@
+{
+    "authors": [
+        {
+            "email": "info@noorinfotech.co.in",
+            "homepage": "https://noorinfotech.co.in",
+            "name": "Noor Infotech & Software Solutions"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "NoorInfotech\\GstInvoice\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NoorInfotech\\GstInvoice\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "description": "A small, framework-free PHP library for Indian GST invoices — CGST/SGST vs IGST, HSN/SAC, rounding, and amount in words.",
+    "license": "MIT",
+    "minimum-stability": "stable",
+    "name": "noor-infotech/php-gst-invoice",
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10"
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "type": "library"
+}
